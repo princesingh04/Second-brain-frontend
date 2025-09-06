@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* React Tweet Styles */
+.twitter-embed-container {
+  @apply rounded-lg overflow-hidden w-full;
+  max-height: 400px;
+  min-height: 200px;
+}
+
+.twitter-embed-container [data-theme] {
+  @apply border border-gray-200 rounded-lg w-full;
+  max-height: 400px !important;
+}
+
+/* Ensure tweet content is fully visible but compact */
+.twitter-embed-container iframe,
+.twitter-embed-container [data-theme] {
+  width: 100% !important;
+  min-height: 200px !important;
+  max-height: 400px !important;
+  max-width: none !important;
+}
+
+/* Make tweet content more compact */
+.twitter-embed-container [data-theme] .tweet {
+  max-height: 350px !important;
+  overflow-y: auto !important;
+}
